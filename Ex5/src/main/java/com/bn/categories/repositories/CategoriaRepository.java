@@ -1,4 +1,7 @@
 package com.bn.categories.repositories;
 
-public interface CategoriaRepository {
+import com.bn.categories.models.CategoriaModel;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface CategoriaRepository extends JpaRepository<CategoriaModel, Long> {
 }
