@@ -8,11 +8,11 @@ public class CategoriaModel {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    Long id;
+    private Long id;
     @Column (name = "CategoriaNome")
-    String nome;
+    private String nome;
     @Column (name = "CategoriaDescricao")
-    String descricao;
+    private String descricao;
 
     public CategoriaModel() {
     }
